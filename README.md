@@ -1,109 +1,214 @@
 # Fiqih Quest
 
-**Aplikasi pembelajaran Fiqih offline untuk siswa Madrasah Tsanawiyah (MTs) kelas VII–IX.**
+**Aplikasi pembelajaran Fiqih berbasis Android untuk siswa Madrasah Tsanawiyah (MTs) kelas VII–IX.**
 
-Fiqih Quest adalah proyek pengembangan aplikasi Android yang bertujuan membantu siswa mempelajari materi Fiqih secara mandiri melalui materi bertahap, latihan, evaluasi, simulasi, dan pencatatan progres belajar. Aplikasi dirancang dengan pendekatan **offline-first** agar fitur inti dapat digunakan tanpa koneksi internet.
+Fiqih Quest dirancang sebagai aplikasi belajar mandiri dengan pendekatan **offline-first**. Siswa dapat menelusuri materi, mengerjakan latihan, mencoba simulasi, serta melihat perkembangan belajar tanpa perlu membuat akun daring.
 
-> **Status proyek:** versi 0.1.0. Struktur konten telah disiapkan untuk 24 bab dan 79 unit. Konten pembelajaran masih berstatus draf dan harus ditinjau serta disetujui guru Fiqih sebelum digunakan sebagai materi final.
+> **Status proyek — v0.1.0 / tahap pengembangan awal.** Source code Android dan struktur konten sudah tersedia. Konten Fiqih masih berupa draf dan placeholder, sehingga belum boleh dianggap sebagai materi final atau digunakan sebagai rujukan pembelajaran sebelum diperiksa dan disetujui guru Fiqih.
 
-## Fitur aplikasi
+---
 
-- Onboarding dan profil siswa lokal.
-- Pemilihan kelas VII, VIII, dan IX serta navigasi semester dan bab.
-- Materi pembelajaran berbasis unit.
-- Latihan/kuis dengan hasil dan pembahasan.
-- Simulasi pembelajaran.
-- Ringkasan progres, XP, level, streak, dan pencapaian.
+## Daftar isi
+
+- [Gambaran aplikasi](#gambaran-aplikasi)
+- [Preview tampilan](#preview-tampilan)
+- [Fitur yang tersedia di source code](#fitur-yang-tersedia-di-source-code)
+- [Teknologi](#teknologi)
+- [Arsitektur penyimpanan data](#arsitektur-penyimpanan-data)
+- [Struktur project](#struktur-project)
+- [Menjalankan project](#menjalankan-project)
+- [Status konten pembelajaran](#status-konten-pembelajaran)
+- [Pengembangan selanjutnya](#pengembangan-selanjutnya)
+- [Keamanan dan privasi](#keamanan-dan-privasi)
+- [Pengembang dan lisensi](#pengembang-dan-lisensi)
+
+## Gambaran aplikasi
+
+Fiqih Quest adalah proyek pengembangan aplikasi Android mandiri untuk membantu siswa MTs kelas VII, VIII, dan IX mempelajari materi Fiqih secara bertahap. Aplikasi menggunakan penyimpanan lokal agar fungsi inti dapat digunakan tanpa koneksi internet.
+
+**Sasaran pengguna:** siswa MTs kelas VII–IX  
+**Platform:** Android  
+**Paket aplikasi:** `com.fiqihquest.app`  
+**Versi saat ini:** `0.1.0`
+
+## Preview tampilan
+
+Gambar berikut merupakan preview visual yang disertakan dalam repository. Gambar preview tidak dengan sendirinya membuktikan bahwa seluruh alur atau fitur pada layar telah selesai diimplementasikan dan diuji pada perangkat.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Onboarding</strong><br>
+      <img src="docs/screenshots/01%20-%20Onboarding.jpeg" alt="Preview onboarding Fiqih Quest" width="230">
+    </td>
+    <td align="center" width="50%">
+      <strong>Dashboard — Light Mode</strong><br>
+      <img src="docs/screenshots/02%20-%20Dashboard%20Light%20Mode.jpeg" alt="Preview dashboard light mode Fiqih Quest" width="230">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Dashboard — Dark Mode</strong><br>
+      <img src="docs/screenshots/03%20-%20Dashboard%20Dark%20Mode.jpeg" alt="Preview dashboard dark mode Fiqih Quest" width="230">
+    </td>
+    <td align="center">
+      <strong>Progres belajar</strong><br>
+      <img src="docs/screenshots/04%20-%20Progress.jpeg" alt="Preview progres belajar Fiqih Quest" width="230">
+    </td>
+  </tr>
+</table>
+
+**Arsip konsep tambahan:** [Preview Ranking](docs/screenshots/05%20-%20Ranking.jpeg). Tampilan ranking disimpan sebagai arsip visual dan **bukan bagian dari ruang lingkup MVP saat ini**.
+
+## Fitur yang tersedia di source code
+
+- Onboarding dan profil siswa yang disimpan secara lokal.
+- Pemilihan kelas VII, VIII, dan IX serta penelusuran semester dan bab.
+- Pemanggilan konten pembelajaran dari file JSON lokal.
+- Latihan pilihan ganda dengan pemeriksaan jawaban dan pembahasan.
+- Simulasi interaktif untuk menyusun urutan langkah praktik wudu.
+- Ringkasan progres, XP, level, streak, dan badge pencapaian.
 - Pengaturan tema Light dan Dark.
-- Penyimpanan data siswa secara lokal.
+- Reset profil dan progres lokal melalui pengaturan aplikasi.
 
-Fitur dan kelengkapan materi dapat berubah selama pengembangan. Jangan menganggap seluruh 79 unit sudah berisi materi final: pada snapshot ini lima soal contoh tersedia dan satu simulasi tercantum dalam data konten.
+Kelengkapan materi, jumlah soal, dan kesiapan tiap fitur masih berkembang. Aplikasi ini belum menyediakan akun daring, sinkronisasi cloud, atau leaderboard pada MVP.
 
 ## Teknologi
 
 | Area | Teknologi |
 |---|---|
 | Platform | Android |
-| Bahasa | Kotlin |
-| UI | Android View System dan AndroidX Fragments (UI dibangun melalui kode Kotlin) |
-| Penyimpanan progres | Room / SQLite |
-| Konten belajar | JSON lokal di `src/main/assets/content.json` |
-| Preferensi sederhana | Android SharedPreferences |
-| Build | Gradle Wrapper |
-| Minimum SDK yang dikonfigurasi | API 23 (Android 6.0) |
-| Compile / Target SDK | API 34 / API 34 |
-| Java target | Java 17 |
+| Bahasa pemrograman | Kotlin |
+| Antarmuka | Android View System, AndroidX Fragments, Material Components |
+| Database lokal | Room / SQLite |
+| Konten pembelajaran | JSON lokal |
+| Preferensi | Android SharedPreferences |
+| Build system | Gradle Wrapper |
+| Android Gradle Plugin | 8.5.0 |
+| Kotlin | 1.9.24 |
+| Minimum SDK terkonfigurasi | API 23 — Android 6.0 |
+| Compile SDK / Target SDK | API 34 / API 34 |
+| Java / Kotlin JVM target | 17 |
 
-## Arsitektur penyimpanan
+## Arsitektur penyimpanan data
 
-Fiqih Quest memisahkan konten pembelajaran dari data siswa:
+Fiqih Quest memisahkan konten pembelajaran statis dari data aktivitas siswa.
 
-- **JSON lokal** menyimpan struktur kelas, semester, bab, unit, soal, opsi jawaban, pembahasan, dan simulasi.
-- **Room / SQLite** menyimpan progres unit, percobaan, jawaban per soal, aktivitas harian, dan pencapaian.
-- **SharedPreferences** menyimpan preferensi ringan seperti nama/profil lokal, kelas pilihan, tema, target harian, dan unit terakhir.
+- **JSON lokal** menyimpan struktur kelas, semester, bab, unit, soal, opsi jawaban, pembahasan, dan data simulasi.
+- **Room / SQLite** menyimpan progres unit, percobaan latihan, jawaban, aktivitas harian, dan pencapaian.
+- **SharedPreferences** menyimpan preferensi ringan seperti nama profil, kelas yang dipilih, tema, target harian, dan unit terakhir.
 
-ID konten dari JSON disimpan sebagai string pada catatan progres/percobaan. Konten JSON tidak dimodelkan sebagai tabel Room.
+ID konten dari JSON digunakan sebagai referensi berbentuk string dalam data progres. Konten pembelajaran tidak disimpan sebagai tabel Room.
 
 ## Struktur project
 
+Repository ini menggunakan satu modul aplikasi Android pada direktori root.
+
 ```text
-FiqihQuest/
-├── gradle/                       # Gradle Wrapper
+Fiqih-Quest-Android/
+├── gradle/
+│   └── wrapper/                  # Gradle Wrapper
+├── docs/
+│   └── screenshots/              # Preview tampilan aplikasi
 ├── src/main/
-│   ├── assets/content.json       # Konten pembelajaran lokal
+│   ├── assets/
+│   │   └── content.json           # Struktur dan konten Fiqih lokal
 │   ├── java/com/fiqihquest/app/
-│   │   ├── data/                 # Content loader, Room, preferensi, aturan, store
-│   │   ├── ui/                   # Fragment dan komponen antarmuka
+│   │   ├── data/                  # Content loader, Room, preferensi, aturan
+│   │   ├── ui/                    # Activity, Fragment, dan komponen UI
 │   │   ├── FiqihApp.kt
 │   │   └── MainActivity.kt
-│   └── res/                      # Resource Android, tema, ikon
+│   └── res/                       # Ikon, warna, dan tema Android
 ├── build.gradle.kts
 ├── settings.gradle.kts
 ├── gradle.properties
 ├── gradlew
-└── gradlew.bat
+├── gradlew.bat
+└── proguard-rules.pro
 ```
 
 ## Menjalankan project
 
-1. Clone repository:
+### Persyaratan
 
-   ```bash
-   git clone https://github.com/techvance-dev/Fiqih-Quest-Android.git
-   ```
+- Android Studio yang mendukung Android Gradle Plugin 8.5.0.
+- JDK 17.
+- Android SDK 34.
+- Koneksi internet pada proses pertama untuk mengunduh Gradle dan dependensi.
 
-2. Buka folder project `FiqihQuest` melalui Android Studio.
-3. Pastikan Android SDK 34 dan JDK 17 tersedia.
-4. Lakukan Gradle Sync. Koneksi internet diperlukan saat pertama kali mengunduh Gradle dan dependensi.
-5. Jalankan aplikasi pada emulator atau perangkat Android yang sesuai.
-
-Build melalui terminal:
+### Clone repository
 
 ```bash
-# Windows
-.\gradlew.bat assembleDebug
+git clone https://github.com/techvance-dev/Fiqih-Quest-Android.git
+cd Fiqih-Quest-Android
+```
 
-# macOS / Linux
+Buka **folder root `Fiqih-Quest-Android`** melalui Android Studio, lalu tunggu Gradle Sync selesai. Folder root tersebut adalah lokasi file `settings.gradle.kts` dan `build.gradle.kts`.
+
+### Build APK debug
+
+Jalankan dari folder root project:
+
+**Windows PowerShell**
+
+```powershell
+.\gradlew.bat assembleDebug
+```
+
+**macOS / Linux**
+
+```bash
 ./gradlew assembleDebug
 ```
 
-APK debug akan dihasilkan pada `build/outputs/apk/debug/` setelah build berhasil.
+Apabila build berhasil, APK debug tersedia di:
 
-## Konten dan validasi
+```text
+build/outputs/apk/debug/
+```
 
-Konten dalam `src/main/assets/content.json` adalah data draf untuk pengembangan. Ringkasan materi, pertanyaan, kunci jawaban, pembahasan, istilah, dan kesesuaian dengan buku/LKS sekolah harus diverifikasi guru Fiqih. Jangan gunakan label konten `approved` sebelum proses peninjauan benar-benar dilakukan.
+Build belum dianggap berhasil sebelum proses Gradle selesai tanpa error. APK debug bukan rilis produksi.
 
-Konten harus ditulis sebagai ringkasan orisinal dengan mencantumkan sumber rujukannya; jangan menyalin isi buku berhak cipta secara utuh.
+## Status konten pembelajaran
 
-## Keamanan repository
+File konten utama berada di `src/main/assets/content.json`. Struktur data saat ini mencakup:
 
-Jangan commit file `local.properties`, folder `.gradle/`, folder `build/`, APK/AAB hasil build, keystore, atau informasi rahasia. Keystore untuk rilis harus disimpan secara privat dan dicadangkan dengan aman.
+| Kelas | Jumlah bab | Jumlah unit |
+|---|---:|---:|
+| VII | 9 | 31 |
+| VIII | 7 | 25 |
+| IX | 8 | 23 |
+| **Total** | **24** | **79** |
 
-## Kontributor
+**Penting:** angka tersebut menunjukkan struktur bab dan unit, bukan jumlah materi yang sudah selesai. Pada snapshot repository ini, sebagian besar isi unit masih berupa placeholder, ringkasan unit belum diisi, terdapat lima soal contoh, dan satu simulasi wudu. Status konten ditandai sebagai draf.
 
-**Muhammad Haidar Akhsa Dinaka**  
-Pengembang tunggal · Teknik Informatika
+Sebelum aplikasi digunakan untuk pembelajaran, setiap ringkasan materi, istilah, hukum Fiqih, pertanyaan, kunci jawaban, pembahasan, dan sumber rujukan harus diperiksa serta disetujui guru Fiqih. Jangan mengubah status konten menjadi `approved` sebelum validasi benar-benar dilakukan.
 
-## Catatan
+Materi perlu ditulis sebagai ringkasan orisinal dengan mencantumkan sumber rujukan. Hindari menyalin isi buku atau bahan ajar berhak cipta secara utuh.
 
-Fiqih Quest merupakan proyek pengembangan mandiri. Proyek ini bukan aplikasi resmi Universitas Muria Kudus maupun program resmi madrasah. Penggunaan untuk pembelajaran memerlukan peninjauan dan persetujuan guru Fiqih.
+## Pengembangan selanjutnya
+
+Prioritas pengembangan yang disarankan:
+
+1. Melengkapi materi, ringkasan, dan latihan pada bab prioritas.
+2. Meminta guru Fiqih meninjau isi materi dan kunci jawaban.
+3. Menguji alur belajar, kuis, simulasi, penyimpanan progres, dan reset data.
+4. Menguji kompatibilitas pada perangkat Android dengan spesifikasi rendah.
+5. Menyiapkan APK rilis setelah pengujian dan validasi selesai.
+
+## Keamanan dan privasi
+
+- Data profil dan progres disimpan secara lokal di perangkat.
+- Jangan memasukkan data pribadi siswa ke screenshot atau contoh data repository.
+- Jangan commit `local.properties`, folder `.gradle/`, folder `build/`, APK/AAB, keystore, atau kredensial.
+- Simpan keystore rilis dan kata sandinya secara privat serta buat cadangan yang aman.
+
+## Pengembang dan lisensi
+
+**Pengembang:** Muhammad Haidar Akhsa Dinaka  
+**Peran:** Pengembang tunggal  
+**Bidang:** Teknik Informatika
+
+Fiqih Quest merupakan proyek pengembangan mandiri, bukan aplikasi resmi Universitas Muria Kudus atau program resmi madrasah.
+
+Repository ini saat ini **belum menyertakan file LICENSE**. Dengan demikian, jangan menganggap kode atau kontennya telah diberikan dengan lisensi open-source tertentu. Ketentuan penggunaan dan distribusi perlu ditetapkan oleh pemilik repository.
