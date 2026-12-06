@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FiqihQuest" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/fq_button</item>
+        <item name="colorOnPrimary">@color/fq_on_button</item>
+        <item name="colorSurface">@color/fq_surface</item>
+        <item name="colorOnSurface">@color/fq_text</item>
+        <item name="android:windowBackground">@color/fq_background</item>
+        <item name="android:statusBarColor">@color/fq_background</item>
+        <item name="android:navigationBarColor">@color/fq_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

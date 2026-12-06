@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fq_background">#F4F7FA</color>
+    <color name="fq_surface">#FFFFFF</color>
+    <color name="fq_text">#172B4D</color>
+    <color name="fq_muted">#586A82</color>
+    <color name="fq_primary">#159E9A</color>
+    <color name="fq_button">#0F807C</color>
+    <color name="fq_on_button">#FFFFFF</color>
+    <color name="fq_secondary">#8B6CD9</color>
+    <color name="fq_blue">#4C8DDB</color>
+    <color name="fq_border">#E4EAF0</color>
+    <color name="fq_track">#E4EAF0</color>
+    <color name="fq_hero">#14243A</color>
+    <color name="fq_on_hero">#FFFFFF</color>
+    <color name="fq_on_hero_muted">#C9D5E3</color>
+    <color name="fq_success">#1E7F52</color>
+    <color name="fq_success_bg">#E4F5EC</color>
+    <color name="fq_error">#C0392B</color>
+    <color name="fq_error_bg">#FBE9E7</color>
+    <color name="fq_amber">#B86E00</color>
+    <color name="fq_tile_teal">#E3F5F3</color>
+    <color name="fq_tile_purple">#EEE9FA</color>
+    <color name="fq_tile_blue">#E6EEF9</color>
+    <color name="fq_tile_amber">#FFF1D6</color>
+    <color name="fq_disabled_bg">#E4EAF0</color>
+    <color name="fq_disabled_text">#586A82</color>
+    <color name="fq_ripple">#26159E9A</color>
+</resources>

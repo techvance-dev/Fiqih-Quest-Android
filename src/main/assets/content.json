@@ -1,0 +1,1085 @@
+{
+ "version": 1,
+ "grades": [
+  {
+   "id": "VII",
+   "title": "Kelas VII",
+   "subtitle": "Dasar-dasar ibadah",
+   "chapters": [
+    {
+     "id": "VII-1",
+     "semester": 1,
+     "no": 1,
+     "title": "Alat-Alat Bersuci",
+     "units": [
+      {
+       "id": "VII-1-A",
+       "title": "Pengertian dan Dasar Hukum Bersuci (Thaharah)",
+       "objective": "Memahami pengertian dan dasar hukum bersuci.",
+       "body": "Thaharah secara bahasa berarti bersih atau suci. Menurut istilah fiqih, thaharah adalah menghilangkan hadas dan najis agar ibadah seperti salat dapat dilakukan dengan sah.\n\n[CONTOH DRAF: ganti dengan ringkasan dari buku Fikih Kemenag dan validasi guru.]",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": [
+        {
+         "id": "VII-1-A-Q1",
+         "text": "Secara bahasa, thaharah berarti …",
+         "options": [
+          "Bersih atau suci",
+          "Beribadah",
+          "Berdoa",
+          "Berpuasa"
+         ],
+         "answer": 0,
+         "explanation": "Thaharah secara bahasa berarti bersih atau suci."
+        },
+        {
+         "id": "VII-1-A-Q2",
+         "text": "Thaharah dilakukan untuk menghilangkan …",
+         "options": [
+          "Rasa lapar",
+          "Hadas dan najis",
+          "Rasa kantuk",
+          "Rasa haus"
+         ],
+         "answer": 1,
+         "explanation": "Tujuan thaharah adalah menghilangkan hadas dan najis."
+        },
+        {
+         "id": "VII-1-A-Q3",
+         "text": "Salah satu ibadah yang mensyaratkan bersuci terlebih dahulu adalah …",
+         "options": [
+          "Makan",
+          "Tidur",
+          "Salat",
+          "Berjalan"
+         ],
+         "answer": 2,
+         "explanation": "Salat hanya sah jika dikerjakan dalam keadaan suci dari hadas dan najis."
+        },
+        {
+         "id": "VII-1-A-Q4",
+         "text": "Orang yang hendak salat wajib dalam keadaan …",
+         "options": [
+          "Suci dari hadas dan najis",
+          "Berpuasa",
+          "Memakai pakaian baru",
+          "Membawa air"
+         ],
+         "answer": 0,
+         "explanation": "Salah satu syarat sah salat adalah suci dari hadas dan najis."
+        },
+        {
+         "id": "VII-1-A-Q5",
+         "text": "Salah satu hikmah bersuci adalah …",
+         "options": [
+          "Menghemat waktu",
+          "Menjaga kebersihan dan kesehatan",
+          "Menambah harta",
+          "Menghindari belajar"
+         ],
+         "answer": 1,
+         "explanation": "Bersuci menjaga kebersihan badan, pakaian, dan tempat ibadah."
+        }
+       ]
+      },
+      {
+       "id": "VII-1-B",
+       "title": "Macam-Macam Air untuk Bersuci (Air Mutlak, Musta'mal, Mutanajjis, Musyammas)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-1-C",
+       "title": "Alat Bersuci Selain Air (Batu dan Benda Padat melalui Qiyas)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-1-D",
+       "title": "Hikmah Penggunaan Alat-Alat Bersuci",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VII-2",
+     "semester": 1,
+     "no": 2,
+     "title": "Bersuci dari Najis dan Hadas",
+     "units": [
+      {
+       "id": "VII-2-A",
+       "title": "Pengertian, Macam-Macam Najis (Mukhaffafah, Mutawassithah, Mughalladhah), dan Cara Menyucikannya",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-2-B",
+       "title": "Pengertian dan Macam-Macam Hadas (Hadas Kecil dan Hadas Besar)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-2-C",
+       "title": "Tata Cara Istinja', Wudu, Tayamum, dan Mandi Wajib",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-2-D",
+       "title": "Hikmah Bersuci dari Najis dan Hadas",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VII-3",
+     "semester": 1,
+     "no": 3,
+     "title": "Salat Fardu Lima Waktu",
+     "units": [
+      {
+       "id": "VII-3-A",
+       "title": "Pengertian, Dasar Hukum, dan Waktu Salat Fardu",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-3-B",
+       "title": "Syarat Wajib dan Syarat Sah Salat",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-3-C",
+       "title": "Rukun Salat dan Sunah Salat (Ab'ad dan Hai'at)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-3-D",
+       "title": "Hal-Hal yang Membatalkan Salat dan Makruh dalam Salat",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VII-4",
+     "semester": 1,
+     "no": 4,
+     "title": "Salat Berjamaah",
+     "units": [
+      {
+       "id": "VII-4-A",
+       "title": "Pengertian, Hukum, dan Keutamaan Salat Berjamaah",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-4-B",
+       "title": "Syarat Menjadi Imam dan Makmum",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-4-C",
+       "title": "Ketentuan Makmum Muwafiq dan Masbuq",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-4-D",
+       "title": "Tata Cara Mengingatkan Imam yang Lupa dan Pergantian Imam",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VII-5",
+     "semester": 1,
+     "no": 5,
+     "title": "Zikir dan Doa Setelah Salat",
+     "units": [
+      {
+       "id": "VII-5-A",
+       "title": "Pengertian dan Manfaat Zikir serta Doa",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-5-B",
+       "title": "Adab Berzikir dan Berdoa",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-5-C",
+       "title": "Bacaan Zikir dan Doa Setelah Salat Fardu",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VII-6",
+     "semester": 2,
+     "no": 6,
+     "title": "Salat Jumat",
+     "units": [
+      {
+       "id": "VII-6-A",
+       "title": "Pengertian, Hukum, dan Dasar Hukum Salat Jumat",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-6-B",
+       "title": "Syarat Wajib dan Syarat Sah Salat Jumat",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-6-C",
+       "title": "Rukun dan Syarat Dua Khotbah Jumat",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-6-D",
+       "title": "Sunah dan Adab Salat Jumat",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VII-7",
+     "semester": 2,
+     "no": 7,
+     "title": "Salat Fardu Jamak dan Qasar",
+     "units": [
+      {
+       "id": "VII-7-A",
+       "title": "Ketentuan dan Tata Cara Salat Jamak (Taqdim dan Ta'khir)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-7-B",
+       "title": "Ketentuan dan Tata Cara Salat Qasar",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-7-C",
+       "title": "Tata Cara Salat Jamak Qasar",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VII-8",
+     "semester": 2,
+     "no": 8,
+     "title": "Salat Fardu dalam Kondisi Tertentu",
+     "units": [
+      {
+       "id": "VII-8-A",
+       "title": "Tata Cara Salat bagi Orang Sakit (Duduk, Berbaring, Isyarat)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-8-B",
+       "title": "Tata Cara Salat di Atas Kendaraan",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-8-C",
+       "title": "Pengertian dan Tata Cara Salat Khauf (Dalam Keadaan Darurat/Perang)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VII-9",
+     "semester": 2,
+     "no": 9,
+     "title": "Salat Sunah Muakkad dan Ghairu Muakkad",
+     "units": [
+      {
+       "id": "VII-9-A",
+       "title": "Salat Sunah Muakkad (Rawatib, Tahajud, Dhuha, Tarawih, Witir, Idain, Istikharah)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VII-9-B",
+       "title": "Salat Sunah Ghairu Muakkad (Tahiyatul Masjid, Tasbih, Istisqa, Gerhana/Kusuf-Khusuf)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VII, Kemenag RI (Mashuri, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VIII",
+   "title": "Kelas VIII",
+   "subtitle": "Ibadah dan muamalah",
+   "chapters": [
+    {
+     "id": "VIII-1",
+     "semester": 1,
+     "no": 1,
+     "title": "Sujud Sahwi, Syukur, dan Tilawah",
+     "units": [
+      {
+       "id": "VIII-1-A",
+       "title": "Ketentuan dan Tata Cara Sujud Sahwi",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-1-B",
+       "title": "Ketentuan dan Tata Cara Sujud Syukur",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-1-C",
+       "title": "Ketentuan dan Tata Cara Sujud Tilawah (termasuk Ayat-Ayat Sajdah)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VIII-2",
+     "semester": 1,
+     "no": 2,
+     "title": "Zakat",
+     "units": [
+      {
+       "id": "VIII-2-A",
+       "title": "Pengertian, Hukum, dan Macam-Macam Zakat",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-2-B",
+       "title": "Ketentuan Zakat Fitrah (Syarat, Rukun, Waktu, Takaran)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-2-C",
+       "title": "Ketentuan Zakat Mal (Harta yang Wajib Dizakati, Nisab, dan Haul)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-2-D",
+       "title": "Golongan Penerima Zakat (Mustahiq) dan Orang yang Tidak Berhak Menerima Zakat",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VIII-3",
+     "semester": 1,
+     "no": 3,
+     "title": "Puasa Fardu dan Sunah",
+     "units": [
+      {
+       "id": "VIII-3-A",
+       "title": "Pengertian, Syarat Wajib, Syarat Sah, Rukun, dan Sunah Puasa",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-3-B",
+       "title": "Hal-Hal yang Memakruhkan dan Membatalkan Puasa",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-3-C",
+       "title": "Macam-Macam Puasa Wajib (Ramadan, Nazar, Kafarat) dan Sunah",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-3-D",
+       "title": "Waktu-Waktu yang Diharamkan untuk Berpuasa",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VIII-4",
+     "semester": 1,
+     "no": 4,
+     "title": "Iktikaf",
+     "units": [
+      {
+       "id": "VIII-4-A",
+       "title": "Pengertian, Dasar Hukum, dan Tujuan Iktikaf",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-4-B",
+       "title": "Syarat, Rukun, dan Sunah Iktikaf",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-4-C",
+       "title": "Hal-Hal yang Membatalkan Iktikaf",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VIII-5",
+     "semester": 2,
+     "no": 5,
+     "title": "Sedekah, Hibah, dan Hadiah",
+     "units": [
+      {
+       "id": "VIII-5-A",
+       "title": "Ketentuan, Rukun, dan Syarat Sedekah",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-5-B",
+       "title": "Ketentuan, Rukun, dan Syarat Hibah",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-5-C",
+       "title": "Ketentuan, Rukun, dan Syarat Hadiah",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-5-D",
+       "title": "Perbedaan antara Sedekah, Hibah, dan Hadiah",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VIII-6",
+     "semester": 2,
+     "no": 6,
+     "title": "Haji dan Umrah",
+     "units": [
+      {
+       "id": "VIII-6-A",
+       "title": "Pengertian, Hukum, Syarat, dan Rukun Haji",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-6-B",
+       "title": "Wajib Haji, Sunah Haji, dan Larangan Ihram beserta Damnya",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-6-C",
+       "title": "Ketentuan dan Tata Cara Ibadah Umrah",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-6-D",
+       "title": "Urutan Pelaksanaan Manasik Haji dan Umrah",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "VIII-7",
+     "semester": 2,
+     "no": 7,
+     "title": "Makanan dan Minuman Halal dan Haram",
+     "units": [
+      {
+       "id": "VIII-7-A",
+       "title": "Kriteria dan Jenis Makanan serta Minuman yang Halal",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-7-B",
+       "title": "Jenis Makanan dan Minuman yang Diharamkan (Haram Lidzatihi dan Haram Lighairihi)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "VIII-7-C",
+       "title": "Akibat Mengonsumsi Makanan/Minuman Haram dan Adab Makan-Minum",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas VIII, Kemenag RI (H. Zainul Ma'arif, 2019/2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "IX",
+   "title": "Kelas IX",
+   "subtitle": "Muamalah dan pengurusan jenazah",
+   "chapters": [
+    {
+     "id": "IX-1",
+     "semester": 1,
+     "no": 1,
+     "title": "Penyembelihan Hewan",
+     "units": [
+      {
+       "id": "IX-1-A",
+       "title": "Pengertian, Hukum, dan Syarat Penyembelihan Hewan",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-1-B",
+       "title": "Ketentuan Penyembelih, Hewan yang Disembelih, dan Alat Penyembelihan",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-1-C",
+       "title": "Tata Cara Penyembelihan Tradisional dan Mekanik",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "IX-2",
+     "semester": 1,
+     "no": 2,
+     "title": "Kurban dan Akikah",
+     "units": [
+      {
+       "id": "IX-2-A",
+       "title": "Ketentuan Ibadah Kurban (Hukum, Waktu, Syarat Hewan, Pembagian Daging)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-2-B",
+       "title": "Ketentuan Ibadah Akikah (Hukum, Waktu, Jumlah Hewan, Tata Cara)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-2-C",
+       "title": "Perbedaan dan Hikmah Kurban serta Akikah",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "IX-3",
+     "semester": 1,
+     "no": 3,
+     "title": "Jual Beli, Khiyar, dan Qirad",
+     "units": [
+      {
+       "id": "IX-3-A",
+       "title": "Pengertian, Rukun, dan Syarat Jual Beli",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-3-B",
+       "title": "Bentuk-Bentuk Jual Beli yang Terlarang dalam Islam",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-3-C",
+       "title": "Pengertian dan Macam-Macam Khiyar (Majelis, Syarat, Aibi)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-3-D",
+       "title": "Ketentuan Kerja Sama Bagi Hasil (Qirad / Mudharabah)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "IX-4",
+     "semester": 1,
+     "no": 4,
+     "title": "Riba",
+     "units": [
+      {
+       "id": "IX-4-A",
+       "title": "Pengertian, Dasar Hukum, dan Bahaya Riba",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-4-B",
+       "title": "Macam-Macam Riba (Fadhl, Qardh, Yad, Nasi'ah)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-4-C",
+       "title": "Tata Cara Menghindari Praktik Riba dalam Transaksi Modern",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "IX-5",
+     "semester": 2,
+     "no": 5,
+     "title": "Ariyah (Pinjam-Meminjam) dan Wadi'ah (Titipan)",
+     "units": [
+      {
+       "id": "IX-5-A",
+       "title": "Pengertian, Rukun, Syarat, dan Kewajiban dalam Ariyah",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-5-B",
+       "title": "Pengertian, Rukun, Syarat, dan Jenis Wadi'ah (Yad Amanah dan Yad Dhamanah)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "IX-6",
+     "semester": 2,
+     "no": 6,
+     "title": "Utang Piutang, Gadai (Rahn), dan Hiwalah",
+     "units": [
+      {
+       "id": "IX-6-A",
+       "title": "Ketentuan, Rukun, dan Adab Utang Piutang (Qardh)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-6-B",
+       "title": "Ketentuan, Rukun, dan Pemanfaatan Barang Gadai (Rahn)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-6-C",
+       "title": "Ketentuan dan Tata Cara Pemindahan Utang (Hiwalah)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "IX-7",
+     "semester": 2,
+     "no": 7,
+     "title": "Sewa-Menyewa (Ijarah) dan Upah (Ujrah)",
+     "units": [
+      {
+       "id": "IX-7-A",
+       "title": "Pengertian, Rukun, dan Syarat Sewa-Menyewa (Ijarah)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-7-B",
+       "title": "Ketentuan Pemberian Upah (Ujrah) serta Hak dan Kewajiban Pekerja",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    },
+    {
+     "id": "IX-8",
+     "semester": 2,
+     "no": 8,
+     "title": "Pengurusan Jenazah dan Harta Waris (Faraid)",
+     "units": [
+      {
+       "id": "IX-8-A",
+       "title": "Kewajiban Umat Islam terhadap Jenazah (Memandikan, Mengafani, Menyalati, Menguburkan)",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-8-B",
+       "title": "Tata Cara Takziah dan Ziarah Kubur",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      },
+      {
+       "id": "IX-8-C",
+       "title": "Dasar-Dasar Ilmu Waris (Faraid): Rukun, Syarat, Sebab, Penghalang, dan Ahli Waris",
+       "objective": "Tujuan pembelajaran belum diisi.",
+       "body": "Materi unit ini belum diisi. Tambahkan ringkasan dari buku Fikih Kemenag melalui file assets/content.json, lalu minta guru memvalidasi sebelum dipakai siswa.",
+       "summary": "",
+       "source": "Fikih MTs Kelas IX, Kemenag RI (Ubaidillah, 2020)",
+       "review_status": "draft",
+       "questions": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "simulations": [
+  {
+   "id": "sim-wudu",
+   "title": "Simulasi Bersuci: Urutan Wudu",
+   "intro": "Susun langkah-langkah wudu dengan urutan yang benar.",
+   "steps": [
+    "Berniat untuk berwudu",
+    "Membasuh wajah",
+    "Membasuh kedua tangan sampai siku",
+    "Mengusap sebagian kepala",
+    "Membasuh kedua kaki sampai mata kaki"
+   ],
+   "explanation": "Wudu dikerjakan secara berurutan (tertib). Cocokkan dengan buku dan arahan guru.",
+   "review_status": "draft"
+  }
+ ]
+}
