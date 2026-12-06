@@ -69,7 +69,7 @@ FiqihQuest/
 1. Clone repository:
 
    ```bash
-   git clone https://github.com/USERNAME/fiqih-quest-android.git
+   git clone https://github.com/techvance-dev/Fiqih-Quest-Android.git
    ```
 
 2. Buka folder project `FiqihQuest` melalui Android Studio.
